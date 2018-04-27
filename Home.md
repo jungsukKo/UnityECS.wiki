@@ -63,4 +63,6 @@ class RotatorSystem : ComponentSystem{
 ```
 
 ### (3) System
-### [유니티ECS구조](https://github.com/jungsukKo/UnityECS/wiki/Unity-ECS%EA%B5%AC%EC%A1%B0)
+### [유니티ECS - Enitity](https://github.com/jungsukKo/UnityECS/wiki/Unity-ECS%EA%B5%AC%EC%A1%B0)
+### [유니티ECS - Component](https://github.com/jungsukKo/UnityECS/wiki/Unity-ECS%EA%B5%AC%EC%A1%B0)
+### [유니티ECS - System](https://github.com/jungsukKo/UnityECS/wiki/Unity-ECS%EA%B5%AC%EC%A1%B0)
