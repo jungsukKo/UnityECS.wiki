@@ -63,3 +63,4 @@ class RotatorSystem : ComponentSystem{
 ```
 
 ### (3) System
+[ssss](https://github.com/jungsukKo/UnityECS/wiki/Unity-ECS%EA%B5%AC%EC%A1%B0)
