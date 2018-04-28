@@ -33,7 +33,7 @@ foreach( System c in Systemlist )
 
 class ExampleSystem {
      void Update(){
-         list l = GetEntities<Group>(); // 이 시스템의 조건이 맞는 모든 Entity를 가지고 온다.
+         list l = GetEntities<Group>(); // 시스템의 조건에 맞는 모든 Entity를 가지고 온다.
          foreach (var e in l )
              ;//로직 부분
      }
