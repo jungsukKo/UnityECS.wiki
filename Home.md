@@ -19,7 +19,7 @@
 > 자신의 데이터나 상태가 없이 오직 입력을 Component로만 받아 처리하는 단일 조건을 가진 이런 함수 구조는 함수형 언어 (F#, 얼랭)와 닮았는데 이는 곧 한가지 방식의 강제된 디자인패턴을 의미하기도 한다. 이로 인해 ECS는 MVVM이나 MVC같은 디자인패턴이란게 없는 패러다임 쉬프트라고 한다. 그 덕분에 가독성/확장성이 좋으나 익숙해지기 전까지 로직을 짜는데 많은 연습이 필요하다.
 
 **[Unity의 SYSTEM]** 
-> 위에 컴포넌트와 시스템의 구조를 보면 한가지 용어가 떠오른다. 학부때 많이 배우던 SIMD(Single instruction multiple data)다. 여기서 당연히 SI에 해당하는 부분이 System이고 MD가 Component이다. 유니티는 데이터인 Component가 메모리 얼라인된 블럭이라는 조건을 강제했다. 이로 인해 옛날 OpenMP라이브러리로 for루프를 간단히 멀티쓰레딩한것과 같이 유니티는 System업데이트 시 한번에 병렬업데이트를 하며 이를 위해 Burst Compiler라는 것을 만들었다.  
+> 위에 컴포넌트와 시스템의 구조를 보면 한가지 용어가 떠오른다. 학부때 많이 배우던 SIMD (Single instruction multiple data)다. 여기서 당연히 SI에 해당하는 부분이 System이고 MD가 Component이다. 유니티는 데이터인 Component가 메모리 얼라인된 블럭이라는 조건을 강제했다. 이로 인해 옛날 OpenMP라이브러리로 for루프를 간단히 멀티쓰레딩한것과 같이 유니티는 System업데이트 시 한번에 병렬업데이트를 하며 이를 위해 Burst Compiler라는 것을 만들었다.  
 
 ***
 <br><br>
