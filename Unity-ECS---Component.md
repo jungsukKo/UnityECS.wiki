@@ -21,3 +21,10 @@ class RotatorSystem : ComponentSystem{
     }
 }
 ```
+
+실제 순수 ECS시스템에서 쓰는 컴포넌트는 IComponentData 를 상속받는 Struct다.
+struct MyComponent: IComponentData
+{
+    flaot pos;
+    float velocity;
+} 
