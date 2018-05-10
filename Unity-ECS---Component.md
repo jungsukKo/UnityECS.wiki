@@ -5,10 +5,13 @@
 순수 ECS시스템에서 쓰는 컴포넌트는 IComponentData 를 상속받는 밸류타입인 Struct다. class와 struct의 차이를 모르면 많은 버그를 생성할 것이다. 간단하게 말하면 struct는 int, float와 같은 밸류타입으로서 파라미터로 넘기거나 받을때 reference포인터를 넘기지 않고 값을 카피한다.  그래서 보통 컴포넌트 데이터를 조작할때는 1.읽고 2.바꾸고 3.쓰는 형식이 된다.
 
 ```csharp
-var transform = group.transform[index]; // 읽는다.
-transform.heading = playerInput.move; // 조작한다.
-transform.position += deltaTime * playerInput.move * settings.playerMoveSpeed;
-group.transform[index] = transform; // 쓴다.
+public struct ExampleComp : IComponentData {
+    public float Value;
+}
+
+var comp = group.ExampleComp[index]; // 읽는다.
+comp.Value += deltaTime * 0.5f; // 조작한다.
+group.ExampleComp[index] = comp; // 쓴다.
 ```
 
 <br>
