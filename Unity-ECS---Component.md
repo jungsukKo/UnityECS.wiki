@@ -14,9 +14,7 @@ group.transform[index] = transform; // 쓴다.
 <br>
 
 ## IComponentData 메모리 관리
-유니티의 IComponentData 는 c#의 메니지드 코드로 관리생성된 오브젝트의 레퍼런스를 가지지 않는게 좋다. IComponentData 로 선언된 모든 데이타는 가비지 콜렉션에 추적이 안되는 유니티 고유 메모리에 있기 때문이다.
-
-이 메모리 영역에서 같은 데이터컴포넌트끼리 어레이로 타이트하게 붙어있는다.  EntityArchetype 이라고 하여 ComponentType의 자체 어레이 구조체도 지원하는데, 이를 이용해서 한번에 여러 Entity를 생성할 수도 있다.
+IComponentData 로 선언된 모든 데이타는 가비지 콜렉션에 추적이 안되는 유니티 고유 메모리영역에 어레이로 타이트하게 붙여 관리하고 있기 때문에 c#의 메니지드 코드로 관리생성된 오브젝트의 레퍼런스를 가지지 않는게 좋다.  또한 EntityArchetype 이라고 하여 ComponentType의 자체 어레이 구조체도 지원하는데, 이를 이용해서 한번에 여러 Entity를 생성/소멸/사용 할 수도 있다.
 
 <br>
 
