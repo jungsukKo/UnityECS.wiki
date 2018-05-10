@@ -17,9 +17,16 @@ group.ExampleComp[index] = comp; // 쓴다.
 <br>
 
 ## IComponentData 메모리 관리
-IComponentData 로 선언된 모든 데이타는 가비지 콜렉션에 추적이 안되는 유니티 고유 메모리영역에 어레이로 타이트하게 붙여 관리하고 있기 때문에 c#의 메니지드 코드로 관리생성된 오브젝트의 레퍼런스를 가지지 않는게 좋다.  또한 EntityArchetype 이라고 하여 ComponentType의 자체 어레이 구조체도 지원하는데, 이를 이용해서 한번에 여러 Entity를 생성/소멸/사용 할 수도 있다.
+
+IComponentData 로 선언된 모든 데이타는 가비지 콜렉션에 추적이 안되는 유니티 고유 메모리영역에 어레이로 타이트하게 붙여 관리하고 있기 때문에 c#의 메니지드 코드로 관리생성된 오브젝트의 레퍼런스를 가지지 않는게 좋다.  이렇게 모든 컴포넌트들을 스트림형태의 메모리블럭으로 관리하기 위해 각 컴포넌트는 EntityArchetype 에 링크되어 있다. EntityArchetype는 ComponentType을 관리하는 자체 어레이 구조체로서, 이를 이용해서 한번에 여러 Entity를 생성/소멸/사용 할 수도 있다.
+
+또한 ComponentDataArray 라는 이터레이터가 있는데 보통 시스템이 컴포넌트를 관리할 때 많이 사용한다. 이것은 한 컴퍼넌트타입의 ComponentGroup조건을 만족하는 EntityArchetypes를 모두 이터레이션하여 리스트를 어레이로 관리하게 된다.
 
 <br>
+
+## ComponentGroup
+
+ㅎㅎㅎㅎㅎ
 
 ## 호환성을 위한 코드
 
