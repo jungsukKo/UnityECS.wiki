@@ -24,9 +24,24 @@ IComponentData 로 선언된 모든 데이타는 가비지 콜렉션에 추적�
 
 <br>
 
+## ISharedComponentData
+
+컴포넌트중에는 여러 Entity가 공유하는 컴포넌트도 있다. 예를 들면 같은 우주선 10개를 만든다면 각 우주선의 트랜스폼은 개별 데이터지만 메쉬나 머터리얼같은 데이터는 모두 동일한 것을 쓸 것이다.  공유콤퍼넌트를 가진 Entity들은 메모리상으로 같은 공간에 몰려 구르핑되고 레러펀스 카운트만 올라가므로 이터레이션이 빠르지만 공유데이터를 변경하면 모든 사용 엔터티가 다른 메모리블럭으로 카피될 수 있으니 자제해야 한다.
+
+```csharp
+[System.Serializable]
+public struct MeshInstanceRenderer : ISharedComponentData{
+    public Mesh                 mesh;
+    public Material             material;
+}
+```
+<br>
+
 ## ComponentGroup
 
 ㅎㅎㅎㅎㅎ
+
+<br>
 
 ## 호환성을 위한 코드
 
