@@ -1,6 +1,6 @@
-## ComponentSystem 과 JobComponentSystem
+## JobComponentSystem 이란?
 
-ComponentSystem 은 기존 레거시 EC구조와의 호환때문에 만든 것으로 멀티쓰레드 처리가 안된다. 하지만 순수 ECS 프레임워크에서 돌아가는 JobComponentSystem 은 Burst 컴파일러의 도움으로 멀티스레드로 업데이트 된다. 그 외 인터페이스 함수와 사용법이 다르다. 순수ECS 프레임워크의 시스템인 JobComponentSystem 사용하려면 IComponentData 만 컴포넌트로 쓸 수 있다. 여기서는 JobComponentSystem만 설명하겠다.
+유니티 ECS에서 System 이 2가지 방식으로 나뉜다. 멀티스레드 방식의 JobComponentSystem 과 싱글쓰레드 방식의 ComponentSystem이다jobComponentSystem 은 Burst 컴파일러의 도움으로 멀티스레드로 업데이트 된다. 그 외 인터페이스 함수와 사용법이 다르다. 순수ECS 프레임워크의 시스템인 JobComponentSystem 사용하려면 IComponentData 만 컴포넌트로 쓸 수 있다. 여기서는 JobComponentSystem만 설명하겠다.
 
 <br>
 
