@@ -69,6 +69,8 @@ public class RotationSpeedSystem : JobComponentSystem
 
 <br>
 
+## 디펜던시 Injection
+
 ## PlayerLoop
 
 기본적으로 유니티는 ECS시스템과 함계 유저가 직접 업데이트관리를 할 수 있게 PlayerLoop 라는 구조를 만들고 있다. 하지만 아직 Experimental 이라서 사용을 자제하는게 좋을 것 같다. UnityEngine.Experimental.LowLevel 아래에 PlayerLoop 와 PlayerLoopSystem 이 있다. 이것을 이용하면 업데이트 구조자체도 바꿀수도 있고 내가 만들수도 있지만 완성은 조금 많이 남은 것 같다.
