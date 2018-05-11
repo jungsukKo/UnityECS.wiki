@@ -1,6 +1,8 @@
+유니티 ECS에서 System 이 2가지 방식으로 나뉜다. 멀티스레드 방식의 JobComponentSystem 과 싱글쓰레드 방식의 ComponentSystem이다.
+
 ## JobComponentSystem 이란?
 
-유니티 ECS에서 System 이 2가지 방식으로 나뉜다. 멀티스레드 방식의 JobComponentSystem 과 싱글쓰레드 방식의 ComponentSystem이다jobComponentSystem 은 Burst 컴파일러의 도움으로 멀티스레드로 업데이트 된다. 그 외 인터페이스 함수와 사용법이 다르다. 순수ECS 프레임워크의 시스템인 JobComponentSystem 사용하려면 IComponentData 만 컴포넌트로 쓸 수 있다. 여기서는 JobComponentSystem만 설명하겠다.
+JobComponentSystem 은 Burst 컴파일러의 도움으로 멀티스레드로 업데이트 된다. 당연히 사용방법과 구조가 ComponentSystem가 완전히 다르다.  ComponentSystem 같은 경우는 로직이 ComponentSystem안의 OnUpdate()에 있지만  프레임워크의 시스템인 JobComponentSystem 사용하려면 IComponentData 만 컴포넌트로 쓸 수 있다. 여기서는 JobComponentSystem만 설명하겠다.
 
 <br>
 
