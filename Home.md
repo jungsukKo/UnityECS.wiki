@@ -5,3 +5,5 @@
 ### [유니티ECS - Enitity](https://github.com/jungsukKo/UnityECS/wiki/Unity-ECS%EA%B5%AC%EC%A1%B0)
 ### [유니티ECS - Component](https://github.com/jungsukKo/UnityECS/wiki/Unity-ECS%EA%B5%AC%EC%A1%B0)
 ### [유니티ECS - System](https://github.com/jungsukKo/UnityECS/wiki/Unity-ECS%EA%B5%AC%EC%A1%B0)
+
+아 씨바.. 왜 이렇게 자꾸 바껴 ㅠ.ㅠ 포기..
